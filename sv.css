@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+/* Carte principale style Glassmorphism */
+.card {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px border rgba(255, 255, 255, 0.3);
+    z-index: 10;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    color: #d63384;
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+
+h1 span {
+    color: #ff0000;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    height: 60px;
+}
+
+button {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    font-weight: 600;
+}
+
+#btn-oui {
+    background-color: #ff4d6d;
+    color: white;
+    animation: heartbeat 1.5s infinite;
+}
+
+#btn-non {
+    background-color: #f8f9fa;
+    color: #333;
+    position: absolute; /* Crucial pour le déplacement */
+}
+
+/* Message Troll */
+#troll-message {
+    margin-top: 20px;
+    color: #d63384;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+/* Animation battement de coeur */
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Animation des coeurs en fond */
+.heart-bg {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.5);
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to { transform: translateY(100vh); }
+}
